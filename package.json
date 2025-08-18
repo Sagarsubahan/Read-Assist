@@ -1,0 +1,35 @@
+{
+  "name": "readassist",
+  "version": "1.0.0",
+  "description": "A Chrome extension that provides real-time voice-to-text highlighting with premium TTS capabilities",
+  "main": "content/content.js",
+  "scripts": {
+    "build": "python generate_icons.py",
+    "dev": "echo 'Extension loaded. Make changes and refresh in chrome://extensions/'",
+    "test": "echo 'Open any webpage and test the extension functionality'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "speech-recognition",
+    "text-to-speech",
+    "reading-assistant",
+    "accessibility",
+    "voice-control"
+  ],
+  "author": "ReadAssist Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/readassist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/readassist/issues"
+  },
+  "homepage": "https://github.com/yourusername/readassist#readme",
+  "engines": {
+    "chrome": ">=88"
+  },
+  "devDependencies": {
+    "cairosvg": "^2.7.0"
+  }
+}
